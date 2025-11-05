@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "32Enc2CpFo/t63FOabkkJFuNHrDvIUmdDhWPmSn9Cro=",
+  "Source": "Medical_Office_WebAPI",
+  "BasePath": "_content/Medical_Office_WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
